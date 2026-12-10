@@ -1,0 +1,30 @@
+{
+  "name": "download-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Separator download-service: wraps VidKraken and reports downloads to the gateway.",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/server.ts",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test \"src/**/*.test.ts\"",
+    "typecheck": "tsc",
+    "lint": "oxlint --deny-warnings",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "@fastify/swagger": "^9.9.6",
+    "@fastify/swagger-ui": "^6.1.5",
+    "fastify": "^5.12.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "packageManager": "pnpm@12.16.1"
+}
