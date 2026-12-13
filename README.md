@@ -23,7 +23,14 @@ It is a Fastify app written in TypeScript. Node runs the source directly using t
 | `PUBLIC_URL`        | This service's public URL (e.g. a tunnel or a custom domain), no trailing slash. On Render it defaults to `RENDER_EXTERNAL_URL`, the `onrender.com` URL. VidKraken refuses `localhost` webhooks. |
 | `PORT`              | Set by Render. Defaults to 3000.                                                                                                                                                                 |
 
-`pnpm start` also reads a `.env` file when there is one.
+## Run it locally
+
+```sh
+pnpm install
+pnpm start
+```
+
+`pnpm start` reads the variables above from a `.env` file in the repo root and listens on port 3000.
 
 ## Render
 
